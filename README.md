@@ -79,3 +79,4 @@ import Image from "next/image";
 "# tatrik" 
 "# tatrik" 
 "# tatrik" 
+"# tatrik" 
