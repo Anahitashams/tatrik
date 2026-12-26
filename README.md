@@ -78,3 +78,4 @@ import Image from "next/image";
 - فونت تیتر: Noto Serif Arabic — فونت متن: Vazirmatn
 "# tatrik" 
 "# tatrik" 
+"# tatrik" 
